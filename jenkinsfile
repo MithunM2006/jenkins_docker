@@ -6,6 +6,7 @@ pipeline {
         IMAGE_TAG = 'latest'
         CONTAINER_NAME = 'my-python-container'
         APP_PORT = '5000'
+        PATH+DOCKER = 'C:/Users/STRIX/AppData/Local/Programs/DockerDesktop/resources/bin'
     }
 
     stages {
